@@ -2,6 +2,8 @@
 // Its learning lives in assets/cat-brain.js (CatBrain).
 (() => {
 if (!window.CatBrain) return;
+// The page's own text no longer uses Silkscreen, so ask for it: otherwise the speech bubbles fall back to monospace.
+if (document.fonts) document.fonts.load('11px Silkscreen').catch(() => {});
 const CELL = 40; // CSS px per grid cell
 const DIRS = CatBrain.DIRS;
 const PURRS = ['prrrrrr', '*purrs*', '*slow blink*', 'mrrrp :3', '*headbutts hand*'];

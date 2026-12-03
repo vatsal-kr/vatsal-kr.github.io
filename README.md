@@ -16,7 +16,9 @@ Everything is in `index.html`:
 
 - **Intro:** the `<section class="profile" id="about">` block.
 - **Papers:** one `<article class="pub">` per paper inside `#papers`, newest first. Keep your
-  name as `<b>V. Venkatkrishna</b>` so it gets highlighted.
+  name as `<b>V. Venkatkrishna</b>` so it gets highlighted. Each card ends in icon links: the
+  official PDF, the GitHub repo (only if there is one), and `{}`, which copies the BibTeX from
+  `bib/<key>.bib` (put the venue's official entry there).
 - **News:** one `<li>` per item inside `#news`, newest first.
 - **Links:** the `.links` row. The old `cv/` and `resume/` URLs still redirect to the Google
   Drive CV.
@@ -55,7 +57,7 @@ anything from another site.
 
 ## Notes
 
-- Fonts (Bricolage Grotesque and Silkscreen) are self-hosted Latin subsets under the SIL OFL.
+- Fonts (IBM Plex Sans, Lexend Exa for labels, and Silkscreen inside the cat canvas) are self-hosted Latin subsets under the SIL OFL.
   See `assets/fonts/LICENSE.md`.
 - `docs/superpowers/` holds the design doc, the approved mockup and the build plan. It's hidden
   from search engines via `robots.txt`.
